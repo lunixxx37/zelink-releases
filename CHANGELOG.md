@@ -27,4 +27,4 @@ The young hero's story up to level 3.
 ### Around it
 - English and German, switchable in the settings
 - Optional AI for the princess, off by default, with a self-check in the settings
-- Installer, launcher (`zelink start|stop|restart|version`) and uninstaller
+- One-command installer (`get.sh`), package installer, launcher (`zelink start|stop|restart|version`) and uninstaller

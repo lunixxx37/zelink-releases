@@ -15,7 +15,30 @@
 
 About 450 MB of disk space are needed; almost all of it is animation frames.
 
-## Install
+## Install with one command
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/lunixxx37/zelink-releases/main/get.sh | sh
+```
+
+The script [`get.sh`](../get.sh) finds the latest release, downloads the package, checks it against its
+SHA-256 file, installs it for your user and starts the game. It asks for no password and needs no root rights.
+If the checksum does not match, nothing is installed. Run the same line again later to update.
+
+Piping a script from the internet into a shell means trusting it. If you prefer to read it first:
+
+```sh
+curl -fsSLO https://raw.githubusercontent.com/lunixxx37/zelink-releases/main/get.sh
+less get.sh
+sh get.sh
+```
+
+| Option | Effect |
+| --- | --- |
+| `ZELINK_START=0 sh get.sh` | Install, but do not start the game |
+| `ZELINK_PACKAGE=/path/to/zelink-….tar.gz sh get.sh` | Install from a package you already downloaded |
+
+## Install by hand
 
 1. Download `zelink-<version>.tar.gz` from the [latest release](../../../releases/latest).
 2. Optional, but good practice – check the download against the `.sha256` file next to it:
@@ -59,12 +82,12 @@ exec-once = ~/.local/bin/zelink start
 
 ## Update
 
-Download the new package and run its `install.sh` again. Your save game is kept. Stop the game first
-(`zelink stop`) and start it again afterwards.
+Run the one-line installer again – it stops a running game, installs the new version and starts it. By hand:
+download the new package, `zelink stop`, run its `install.sh`, `zelink start`. Your save game is kept either way.
 
 ## Remove
 
-From the unpacked package folder:
+From the unpacked package folder (download and unpack the package if you used the one-line installer):
 
 ```sh
 ./uninstall.sh

@@ -78,7 +78,15 @@ the way.
 
 ## Quick start
 
-You need **Hyprland**, **[Quickshell](https://quickshell.org)** and **Python 3**. Then:
+You need **Hyprland**, **[Quickshell](https://quickshell.org)** and **Python 3**. Then one line does it all –
+download, checksum, install, start:
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/lunixxx37/zelink-releases/main/get.sh | sh
+```
+
+Rather look before you run? [Read the script](get.sh) first, or install by hand from the
+[package](../../releases/latest):
 
 ```sh
 tar -xzf zelink-*.tar.gz
