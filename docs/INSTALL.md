@@ -1,0 +1,88 @@
+# Installing Zelink
+
+[← Back to the front page](../README.md)
+
+## What you need
+
+| | |
+| --- | --- |
+| **Hyprland** | The companions ask Hyprland where your windows are, so they can walk along them. Other Wayland compositors are not supported yet. |
+| **Quickshell** | The `qs` command. Zelink is developed against Quickshell 0.3 (`quickshell-git` on Arch). |
+| **Python 3** | Only the standard library is used. |
+| **util-linux** | For `setsid` and `flock`; it is part of every common distribution. |
+| **The Cantarell font** | Used for all texts. Without it your default font is used and things may not fit as neatly. |
+| *Optional:* **Claude Code** | Only if you want the princess to chat. See [Optional AI](AI.md). |
+
+About 450 MB of disk space are needed; almost all of it is animation frames.
+
+## Install
+
+1. Download `zelink-<version>.tar.gz` from the [latest release](../../../releases/latest).
+2. Optional, but good practice – check the download against the `.sha256` file next to it:
+
+   ```sh
+   sha256sum -c zelink-*.tar.gz.sha256
+   ```
+
+3. Unpack and install:
+
+   ```sh
+   tar -xzf zelink-*.tar.gz
+   cd zelink-*/
+   ./install.sh
+   ```
+
+`install.sh` copies the two companions to `~/.config/quickshell/link` and `~/.config/quickshell/zelda` and the
+launcher to `~/.local/bin/zelink`. It needs no root rights and installs for your user only. If one of those
+folders already exists, it is moved aside to `<name>.bak-<date>` first – nothing is deleted.
+
+## Start and stop
+
+```sh
+zelink start
+```
+
+```sh
+zelink stop
+```
+
+`zelink restart` and `zelink version` exist too. If your shell does not find `zelink`, `~/.local/bin` is not in
+your `PATH`; run `~/.local/bin/zelink start` instead.
+
+### Start with Hyprland
+
+Add this line to `~/.config/hypr/hyprland.conf`:
+
+```ini
+exec-once = ~/.local/bin/zelink start
+```
+
+## Update
+
+Download the new package and run its `install.sh` again. Your save game is kept. Stop the game first
+(`zelink stop`) and start it again afterwards.
+
+## Remove
+
+From the unpacked package folder:
+
+```sh
+./uninstall.sh
+```
+
+This removes the game and keeps your save. `./uninstall.sh --purge` deletes the save game, the princess's
+settings and her cache as well.
+
+## Where things live
+
+| Path | What |
+| --- | --- |
+| `~/.config/quickshell/link`, `~/.config/quickshell/zelda` | The game |
+| `~/.local/bin/zelink` | The launcher |
+| `~/.local/share/link-begleiter/` | Your save game |
+| `~/.local/share/zelda-begleiterin/` | The princess's own settings (language, AI on/off) |
+| `~/.cache/zelda-begleiterin/` | Walkthrough pages she has looked up (only with AI on) |
+
+## Something is wrong?
+
+Have a look at the [FAQ](FAQ.md), or open an [issue](../../../issues).

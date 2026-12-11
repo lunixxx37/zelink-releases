@@ -1,0 +1,23 @@
+Zelink – License (DRAFT, not yet in force – to be confirmed by the author before the first public release)
+
+Copyright (c) 2026 lunixxx37. All rights reserved.
+
+1. Personal use
+   You may download, install and run Zelink free of charge for your own personal, non-commercial use.
+
+2. What you may not do
+   Without written permission of the author you may not
+   - redistribute Zelink or parts of it, modified or unmodified, including re-uploads of the package;
+   - sell, rent or otherwise commercially exploit it;
+   - reuse its source files (QML, JavaScript, Python), sprites or animations in other projects.
+   The package contains readable source files because the runtime reads them directly. This does not make
+   them open source.
+
+3. Third-party rights
+   Zelink is an unofficial fan project. It is not affiliated with, endorsed by or sponsored by Nintendo.
+   The characters, names and settings it refers to belong to their respective owners; this license does not
+   grant any rights to them and covers only the author's own work.
+
+4. No warranty
+   Zelink is provided "as is", without warranty of any kind. The author is not liable for any damage arising
+   from its use.
