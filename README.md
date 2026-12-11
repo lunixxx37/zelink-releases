@@ -111,9 +111,8 @@ New to the game? **[docs/HOW-TO-PLAY.md](docs/HOW-TO-PLAY.md)** walks you throug
 
 ## About
 
-Zelink is a hobby project made with love for a certain series of adventure games. The sprites and animations were
-generated with [PixelLab](https://www.pixellab.ai) and assembled by hand-written scripts; the game itself is
-written in QML and JavaScript for Quickshell.
+Zelink is a hobby project made with love for a certain series of adventure games. It is written in QML and
+JavaScript for [Quickshell](https://quickshell.org).
 
 > **Unofficial fan project.** Zelink is not affiliated with, endorsed by or sponsored by Nintendo. All characters
 > and names from the series belong to their respective owners. This project is free and makes no money.
