@@ -18,6 +18,7 @@ fail() { printf 'Zelink installer: %s\n' "$*" >&2; exit 1; }
 
 # everything lives in a function, so a download that breaks off halfway cannot run half a script
 main() {
+    [ "$(uname -s)" = "Linux" ] || fail "Zelink is currently available for Linux only."
     for tool in tar python3 sha256sum; do
         command -v "$tool" >/dev/null 2>&1 || fail "'$tool' was not found. Please install it first."
     done

@@ -46,6 +46,16 @@ The settings page names the reason. Usually `claude` is not installed, or you ha
 
 Stop the game, delete (or move away) `~/.local/share/link-begleiter/`, start again.
 
+### Is there a Windows or macOS version?
+
+No. Zelink is currently available for Linux only.
+
+### Which Linux distributions does it run on?
+
+Any distribution on which you can run Hyprland, Quickshell and Python 3. It is developed and tested on CachyOS
+(Arch-based); other distributions should work but are untested. See
+[Where it runs](INSTALL.md#where-it-runs).
+
 ### Does it run on Sway, KDE, GNOME, X11?
 
 Not at the moment. Quickshell itself runs on other Wayland compositors, but Zelink reads window positions from

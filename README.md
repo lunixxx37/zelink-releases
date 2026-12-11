@@ -4,6 +4,8 @@
 
 <h3 align="center">A pixel-art desktop companion game for Hyprland</h3>
 
+<p align="center"><sub>🐧 Linux only for now · Wayland · Hyprland</sub></p>
+
 <p align="center">
   <a href="../../releases/latest"><b>Download</b></a> ·
   <a href="docs/INSTALL.md">Install</a> ·
@@ -77,6 +79,9 @@ the way.
 </table>
 
 ## Quick start
+
+> **Zelink is currently available for Linux only** – more precisely, for the Hyprland desktop. There is no
+> Windows or macOS version. [Which systems exactly?](docs/INSTALL.md#where-it-runs)
 
 You need **Hyprland**, **[Quickshell](https://quickshell.org)** and **Python 3**. Then one line does it all –
 download, checksum, install, start:
