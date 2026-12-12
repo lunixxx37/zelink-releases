@@ -1,4 +1,4 @@
-Zelink – License (DRAFT, not yet in force – to be confirmed by the author before the first public release)
+Zelink – License
 
 Copyright (c) 2026 lunixxx37. All rights reserved.
 
