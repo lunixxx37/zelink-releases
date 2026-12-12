@@ -4,6 +4,9 @@ All notable changes to Zelink, newest first. The number in brackets is the build
 
 ## 0.1.0 – first preview
 
+**Build 166** – fixed: the princess could stay invisible when something interrupted her while the hero held her
+in his arms. She now always comes back into view.
+
 **Build 164** – fixed: after a start the princess could stay invisible although she was there, when the hero
 spoke to her in the first half second.
 
