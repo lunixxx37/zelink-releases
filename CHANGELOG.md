@@ -4,11 +4,12 @@ All notable changes to Zelink, newest first. The number in brackets is the build
 
 ## 0.1.0 – first preview
 
-**Build 154** (and 152) – two fixes after the first test on a fresh machine:
+**Build 155** (with 152 and 154) – fixes after the first test on a fresh machine:
 - After `zelink stop`, `zelink start` could bring back only the princess, because a helper of the stopped hero
   kept the start lock.
 - At start the princess no longer shows up grown-up for a moment and then changes: she appears right away the
   way the save game says, and stays hidden in a new game until the hero has met her.
+- While hidden, she no longer flashes up for a split second at start.
 
 Update by running the one-line installer again.
 
