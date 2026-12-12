@@ -4,6 +4,10 @@ All notable changes to Zelink, newest first. The number in brackets is the build
 
 ## 0.1.0 – first preview
 
+**Build 158** – balance: materials drop less often (2 % / 4 % / 8 % per monster in Story / Medium / Hard, the rare
+one 0.5 %), an elixir needs 20 monster materials instead of 4, rupee rewards are lower (×0.7 / ×1 / ×1.5), a missed
+event returns after 60–90 minutes, and an event leaves 30 seconds to search.
+
 **Build 157** – a much smaller download: 35 MB instead of 450 MB. The package now holds only what this version
 plays – the young hero and the young princess. Their grown-up selves are being reworked and will return with
 the time travel.
