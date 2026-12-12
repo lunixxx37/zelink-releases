@@ -54,6 +54,10 @@ sh get.sh
 | --- | --- |
 | `ZELINK_START=0 sh get.sh` | Install, but do not start the game |
 | `ZELINK_PACKAGE=/path/to/zelink-….tar.gz sh get.sh` | Install from a package you already downloaded |
+| `ZELINK_TMP=/some/folder sh get.sh` | Use that folder as workspace instead of `~/.cache` |
+
+While installing, the script needs about 1.5 GB of free space in `~/.cache` for the download and the unpacked
+package. The workspace is removed when it is done.
 
 ## Install by hand
 
