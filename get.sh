@@ -71,7 +71,10 @@ for a in json.load(open(sys.argv[1])).get("assets", []):
 
     RUNNING=0
     pgrep -f 'qs -c (link|zelda)$' >/dev/null 2>&1 && RUNNING=1
-    [ "$RUNNING" = 1 ] && [ -x "$HOME/.local/bin/zelink" ] && "$HOME/.local/bin/zelink" stop
+    if [ "$RUNNING" = 1 ] && [ -x "$HOME/.local/bin/zelink" ]; then
+        "$HOME/.local/bin/zelink" stop
+        sleep 1
+    fi
 
     sh "$DIR/install.sh"
 

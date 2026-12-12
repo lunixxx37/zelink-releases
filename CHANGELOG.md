@@ -4,6 +4,9 @@ All notable changes to Zelink, newest first. The number in brackets is the build
 
 ## 0.1.0 – first preview
 
+**Build 152** fixes the launcher: after `zelink stop`, `zelink start` could bring back only the princess,
+because a helper of the stopped hero kept the start lock. Update by running the one-line installer again.
+
 The young hero's story up to level 3.
 
 ### The game
