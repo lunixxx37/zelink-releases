@@ -4,6 +4,9 @@ All notable changes to Zelink, newest first. The number in brackets is the build
 
 ## 0.1.0 – first preview
 
+**Build 163** – fixed: at the campfire the princess stood up after a few seconds and sat down the ordinary way.
+She now stays by the fire until it goes out.
+
 **Build 160** – everything the game stores now lives under one name: the save game in `~/.local/share/zelink/`,
 the cache in `~/.cache/zelink/`. An existing save game (`~/.local/share/link-begleiter/`) is moved there by itself
 on the first start. The license is final.
