@@ -105,7 +105,7 @@ New to the game? **[docs/HOW-TO-PLAY.md](docs/HOW-TO-PLAY.md)** walks you throug
 
 ## Good to know
 
-- **Your save game** lives in `~/.local/share/link-begleiter/` and is never touched by installing or updating.
+- **Your save game** lives in `~/.local/share/zelink/` and is never touched by installing or updating.
 - **Nothing goes online** unless you switch the AI on. [What it sends, exactly](docs/AI.md).
 - **It is early.** Version 0.1 covers the young hero's story up to level 3. More is planned.
 

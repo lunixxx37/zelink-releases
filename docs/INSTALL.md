@@ -123,9 +123,9 @@ settings and her cache as well.
 | --- | --- |
 | `~/.config/quickshell/link`, `~/.config/quickshell/zelda` | The game |
 | `~/.local/bin/zelink` | The launcher |
-| `~/.local/share/link-begleiter/` | Your save game |
-| `~/.local/share/zelda-begleiterin/` | The princess's own settings (language, AI on/off) |
-| `~/.cache/zelda-begleiterin/` | Walkthrough pages she has looked up (only with AI on) |
+| `~/.local/share/zelink/save.json` | Your save game |
+| `~/.local/share/zelink/zelda.json` | The princess's own settings (language, AI on/off) |
+| `~/.cache/zelink/` | Walkthrough pages she has looked up (only with AI on) |
 
 ## Something is wrong?
 

@@ -4,6 +4,10 @@ All notable changes to Zelink, newest first. The number in brackets is the build
 
 ## 0.1.0 – first preview
 
+**Build 160** – everything the game stores now lives under one name: the save game in `~/.local/share/zelink/`,
+the cache in `~/.cache/zelink/`. An existing save game (`~/.local/share/link-begleiter/`) is moved there by itself
+on the first start. The license is final.
+
 **Build 158** – balance: materials drop less often (2 % / 4 % / 8 % per monster in Story / Medium / Hard, the rare
 one 0.5 %), an elixir needs 20 monster materials instead of 4, rupee rewards are lower (×0.7 / ×1 / ×1.5), a missed
 event returns after 60–90 minutes, and an event leaves 30 seconds to search.

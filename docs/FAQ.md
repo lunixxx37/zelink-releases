@@ -40,11 +40,11 @@ The settings page names the reason. Usually `claude` is not installed, or you ha
 
 ### Where is my save game? Can I back it up?
 
-`~/.local/share/link-begleiter/spielstand.json`. Copy the file while the game is stopped.
+`~/.local/share/zelink/save.json`. Copy the file while the game is stopped.
 
 ### How do I start over?
 
-Stop the game, delete (or move away) `~/.local/share/link-begleiter/`, start again.
+Stop the game, delete (or move away) `~/.local/share/zelink/save.json`, start again.
 
 ### Is there a Windows or macOS version?
 

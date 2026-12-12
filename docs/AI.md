@@ -44,7 +44,7 @@ Ask her about a game of the series and she checks two fan sites before answering
 | zeldacollection.de | Walkthroughs | Only which game's walkthrough is needed |
 
 Your question itself is never sent to these sites. Walkthrough chapters are cached for 14 days in
-`~/.cache/zelda-begleiterin/` so the site is not asked twice.
+`~/.cache/zelink/` so the site is not asked twice.
 
 Her answers are short – two sentences, in character. She is a companion, not a search engine, and she can be
 wrong.
