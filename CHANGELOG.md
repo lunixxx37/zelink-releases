@@ -4,6 +4,9 @@ All notable changes to Zelink, newest first. The number in brackets is the build
 
 ## 0.1.0 – first preview
 
+**Build 164** – fixed: after a start the princess could stay invisible although she was there, when the hero
+spoke to her in the first half second.
+
 **Build 163** – fixed: at the campfire the princess stood up after a few seconds and sat down the ordinary way.
 She now stays by the fire until it goes out.
 
