@@ -30,7 +30,7 @@ does not – is very welcome.
 | **The Cantarell font** | Used for all texts. Without it your default font is used and things may not fit as neatly. |
 | *Optional:* **Claude Code** | Only if you want the princess to chat. See [Optional AI](AI.md). |
 
-About 450 MB of disk space are needed; almost all of it is animation frames.
+About 45 MB of disk space are needed; almost all of it is animation frames.
 
 ## Install with one command
 
@@ -56,7 +56,7 @@ sh get.sh
 | `ZELINK_PACKAGE=/path/to/zelink-….tar.gz sh get.sh` | Install from a package you already downloaded |
 | `ZELINK_TMP=/some/folder sh get.sh` | Use that folder as workspace instead of `~/.cache` |
 
-While installing, the script needs about 1.5 GB of free space in `~/.cache` for the download and the unpacked
+While installing, the script needs about 150 MB of free space in `~/.cache` for the download and the unpacked
 package. The workspace is removed when it is done.
 
 ## Install by hand

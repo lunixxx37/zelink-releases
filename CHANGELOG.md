@@ -4,6 +4,10 @@ All notable changes to Zelink, newest first. The number in brackets is the build
 
 ## 0.1.0 – first preview
 
+**Build 157** – a much smaller download: 35 MB instead of 450 MB. The package now holds only what this version
+plays – the young hero and the young princess. Their grown-up selves are being reworked and will return with
+the time travel.
+
 **Build 155** (with 152 and 154) – fixes after the first test on a fresh machine:
 - After `zelink stop`, `zelink start` could bring back only the princess, because a helper of the stopped hero
   kept the start lock.

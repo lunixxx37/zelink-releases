@@ -10,7 +10,7 @@
 # Options (environment variables):
 #   ZELINK_PACKAGE=/path/to/zelink-x.y.z-bN.tar.gz   install from a package you already downloaded
 #   ZELINK_START=0                                    do not start the game afterwards
-#   ZELINK_TMP=/some/folder                           work there instead of ~/.cache (about 1.5 GB, removed afterwards)
+#   ZELINK_TMP=/some/folder                           work there instead of ~/.cache (about 150 MB, removed afterwards)
 set -eu
 
 REPO="lunixxx37/zelink-releases"
@@ -30,8 +30,8 @@ main() {
     CACHE="${ZELINK_TMP:-${XDG_CACHE_HOME:-$HOME/.cache}}"
     mkdir -p "$CACHE" || fail "cannot create $CACHE."
     FREE="$(df -Pk "$CACHE" 2>/dev/null | awk 'NR==2 {print $4}')"
-    if [ -n "$FREE" ] && [ "$FREE" -lt 1500000 ]; then
-        fail "not enough free space in $CACHE (about 1.5 GB are needed while installing). Free some space, or set ZELINK_TMP to another folder."
+    if [ -n "$FREE" ] && [ "$FREE" -lt 150000 ]; then
+        fail "not enough free space in $CACHE (about 150 MB are needed while installing). Free some space, or set ZELINK_TMP to another folder."
     fi
     WORK="$(mktemp -d "$CACHE/zelink-install.XXXXXX")"
     trap 'rm -rf "$WORK"' EXIT INT TERM
