@@ -4,6 +4,10 @@ All notable changes to Zelink, newest first. The number in brackets is the build
 
 ## 0.1.0 – first preview
 
+**Build 170** – fixed: when the game started before the screen was there (at login the screen can appear a few
+seconds later), or when the screen went away and came back, both companions kept running but were nowhere to be
+seen. They now move onto the screen by themselves.
+
 **Build 166** – fixed: the princess could stay invisible when something interrupted her while the hero held her
 in his arms. She now always comes back into view.
 
