@@ -4,7 +4,8 @@
 
 ## Where it runs
 
-**Zelink is currently available for Linux only.** There is no Windows or macOS version.
+**Zelink is made for Linux.** For Windows there is an early preview with its own guide:
+[Zelink on Windows](WINDOWS.md). There is no macOS version. The rest of this page is about Linux.
 
 It is not tied to a particular distribution. The game itself is made of QML, JavaScript, Python and pictures,
 so it runs wherever its three requirements run: **Hyprland**, **Quickshell** and **Python 3**. In practice:
@@ -14,7 +15,8 @@ so it runs wherever its three requirements run: **Hyprland**, **Quickshell** and
 | Arch Linux and relatives (CachyOS, EndeavourOS, Manjaro …) with Hyprland | **Tested** – Zelink is developed on CachyOS |
 | Other distributions with Hyprland (Fedora, NixOS, openSUSE, Debian/Ubuntu, Gentoo …) | Should work if you can install Quickshell there; not tested yet |
 | Linux with another desktop (GNOME, KDE Plasma, Sway, any X11 desktop) | Not supported – Zelink asks Hyprland where your windows are |
-| Windows, macOS | Not available |
+| Windows 10 and 11 | **Preview** – runs through its own launcher, see [Zelink on Windows](WINDOWS.md) |
+| macOS | Not available |
 
 If you run it on a distribution not marked as tested, a short note in the [issues](../../../issues) – works or
 does not – is very welcome.

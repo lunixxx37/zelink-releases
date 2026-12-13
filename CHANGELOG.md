@@ -2,6 +2,17 @@
 
 All notable changes to Zelink, newest first. The number in brackets is the build shown in the settings.
 
+## 0.2.0 – Windows preview
+
+**Build 176**
+
+- **Windows preview.** Zelink can now be tried on Windows 10 and 11. Quickshell does not exist there, so the
+  package brings its own small launcher (it needs Python and PySide6). It is an early, experimental build:
+  [what you need and what to expect](docs/WINDOWS.md).
+- **Always on top** (Windows): the two companions stay in front of your windows, and the launcher puts them back
+  in front if Windows lets them sink behind one. A switch in the settings turns this off.
+- Defeated monsters drop a find half as often: 1 % per monster instead of 2 %.
+
 ## 0.1.0 – first preview
 
 **Build 171** – the hero puts the warm scarf on the princess only while she is really asleep. He no longer asks her

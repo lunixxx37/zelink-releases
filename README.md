@@ -4,7 +4,7 @@
 
 <h3 align="center">A pixel-art desktop companion game for Hyprland</h3>
 
-<p align="center"><sub>🐧 Linux only for now · Wayland · Hyprland</sub></p>
+<p align="center"><sub>🐧 Linux · Wayland · Hyprland &nbsp;·&nbsp; 🪟 Windows as an early preview</sub></p>
 
 <p align="center">
   <a href="../../releases/latest"><b>Download</b></a> ·
@@ -80,8 +80,11 @@ the way.
 
 ## Quick start
 
-> **Zelink is currently available for Linux only** – more precisely, for the Hyprland desktop. There is no
-> Windows or macOS version. [Which systems exactly?](docs/INSTALL.md#where-it-runs)
+> **Zelink is made for Linux** – more precisely, for the Hyprland desktop.
+> [Which systems exactly?](docs/INSTALL.md#where-it-runs)
+>
+> **On Windows?** Since 0.2 there is an early, experimental preview: **[Zelink on Windows](docs/WINDOWS.md)**.
+> There is no macOS version.
 
 You need **Hyprland**, **[Quickshell](https://quickshell.org)** and **Python 3**. Then one line does it all –
 download, checksum, install, start:
@@ -107,7 +110,7 @@ New to the game? **[docs/HOW-TO-PLAY.md](docs/HOW-TO-PLAY.md)** walks you throug
 
 - **Your save game** lives in `~/.local/share/zelink/` and is never touched by installing or updating.
 - **Nothing goes online** unless you switch the AI on. [What it sends, exactly](docs/AI.md).
-- **It is early.** Version 0.1 covers the young hero's story up to level 3. More is planned.
+- **It is early.** Version 0.2 covers the young hero's story up to level 3. More is planned.
 
 ## About
 

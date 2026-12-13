@@ -48,7 +48,8 @@ Stop the game, delete (or move away) `~/.local/share/zelink/save.json`, start ag
 
 ### Is there a Windows or macOS version?
 
-No. Zelink is currently available for Linux only.
+For Windows 10 and 11 there is an early preview since version 0.2: [Zelink on Windows](WINDOWS.md). It is
+experimental, and Linux stays the main version. There is no macOS version.
 
 ### Which Linux distributions does it run on?
 
