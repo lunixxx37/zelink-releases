@@ -4,6 +4,9 @@ All notable changes to Zelink, newest first. The number in brackets is the build
 
 ## 0.1.0 – first preview
 
+**Build 171** – the hero puts the warm scarf on the princess only while she is really asleep. He no longer asks her
+to fall asleep for it, and he no longer wakes her to show it again.
+
 **Build 170** – fixed: when the game started before the screen was there (at login the screen can appear a few
 seconds later), or when the screen went away and came back, both companions kept running but were nowhere to be
 seen. They now move onto the screen by themselves.
